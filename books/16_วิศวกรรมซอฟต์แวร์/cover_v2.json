@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "before": 317.78,
+  "after": 352.81,
+  "improvement_pct": 11.0,
+  "file": null,
+  "credit": {
+    "source": "in-house algorithm (own_image_lab)",
+    "license": "Zyphere own",
+    "query": "วิศวกรรมซอฟต์แวร์"
+  }
+}
