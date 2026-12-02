@@ -2,12 +2,7 @@
 
 ทุก patch ผ่าน guard + test ก่อน commit
 
-## SKIP chief.py 16:47
-
-- เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
-    raise URLE
-
-## SKIP quality_ops.py 16:52
+## SKIP supervisors.py 17:37
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
