@@ -2,7 +2,7 @@
 
 ทุก patch ผ่าน guard + test ก่อน commit
 
-## SKIP self_coder.py 16:07
+## SKIP dev_brain.py 20:10
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
