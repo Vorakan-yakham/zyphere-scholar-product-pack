@@ -2,12 +2,7 @@
 
 ทุก patch ผ่าน guard + test ก่อน commit
 
-## SKIP dev_brain.py 14:32
-
-- เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
-    raise URLE
-
-## SKIP quality_ops.py 14:38
+## SKIP music_studio.py 15:07
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
