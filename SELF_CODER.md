@@ -2,7 +2,11 @@
 
 ทุก patch ผ่าน guard + test ก่อน commit
 
-## SKIP app.py 05:07
+## SKIP store.py 05:38
+
+- เหตุผล: no valid proposal
+
+## SKIP quality_ops.py 05:44
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
