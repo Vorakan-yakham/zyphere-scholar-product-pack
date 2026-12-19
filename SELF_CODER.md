@@ -2,12 +2,7 @@
 
 ทุก patch ผ่าน guard + test ก่อน commit
 
-## SKIP store.py 08:19
-
-- เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
-    raise URLE
-
-## SKIP quality_ops.py 08:25
+## SKIP supervisors.py 08:55
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
