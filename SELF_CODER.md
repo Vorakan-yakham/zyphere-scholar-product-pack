@@ -11,3 +11,8 @@
 - เหตุผล: push failed, reverted: . Please make sure all processes
 are terminated then try again. If it still fails, a git process
 may have crashed in thi
+
+## SKIP research.py 13:42
+
+- เหตุผล: verify failed, reverted:  return by_rely", "?")] = by_rel.get(r.get("reliability", "?"), 0) + 1
+                                                 
