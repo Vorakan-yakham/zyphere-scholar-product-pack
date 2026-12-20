@@ -11,3 +11,10 @@
 
 - เหตุผล: verify failed, reverted:  File "/opt/render/project/python/Python-3.14.10/lib/python3.14/urllib/request.py", line 1336, in do_open
     raise URLE
+
+## SKIP app.py 08:21
+
+- เหตุผล: verify failed, reverted:   File "app.py", line 3619
+    *query* is a non‑empty string and caps *n* to a reasonable maximum
+                    ^
+
