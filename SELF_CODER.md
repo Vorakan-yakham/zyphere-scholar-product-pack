@@ -7,3 +7,9 @@
 - เหตุผล: verify failed, reverted: 
     assert "artificial intelligence" in q and "medicine" in q, "Thai->EN translation failed"
            ^^^^^^^^^^^^^^^
+
+## SKIP app.py 13:32
+
+- เหตุผล: verify failed, reverted: 
+    assert "artificial intelligence" in q and "medicine" in q, "Thai->EN translation failed"
+           ^^^^^^^^^^^^^^^
