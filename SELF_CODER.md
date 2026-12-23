@@ -13,3 +13,9 @@
 - เหตุผล: verify failed, reverted: 
     assert "artificial intelligence" in q and "medicine" in q, "Thai->EN translation failed"
            ^^^^^^^^^^^^^^^
+
+## SKIP research.py 09:05
+
+- เหตุผล: verify failed, reverted: 
+    assert "artificial intelligence" in q and "medicine" in q, "Thai->EN translation failed"
+           ^^^^^^^^^^^^^^^
