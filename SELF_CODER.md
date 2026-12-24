@@ -6,3 +6,8 @@
 
 - เหตุผล: verify failed, reverted:   File "/opt/render/project/src/test_zyphere.py", line 41, in main
     assert js_ok(), "JavaScript syntax error in index
+
+## SKIP app.py 07:56
+
+- เหตุผล: verify failed, reverted:   File "/opt/render/project/src/test_zyphere.py", line 41, in main
+    assert js_ok(), "JavaScript syntax error in index
