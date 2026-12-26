@@ -11,3 +11,9 @@
 - เหตุผล: push failed, reverted: . Please make sure all processes
 are terminated then try again. If it still fails, a git process
 may have crashed in thi
+
+## SKIP research.py 10:59
+
+- เหตุผล: push failed, reverted: . Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in thi
