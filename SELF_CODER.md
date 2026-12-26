@@ -10,3 +10,9 @@
 ## SKIP app.py 20:31
 
 - เหตุผล: exception, reverted: Command '['git', 'commit', '-m', 'self-coder: local-brain']' timed out after 180 seconds
+
+## SKIP research.py 20:35
+
+- เหตุผล: push failed, reverted: . Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in thi
