@@ -1,6 +1,6 @@
 # แผนสร้างรายได้ที่สภาคิดเอง (อัปเดตอัตโนมัติ)
 
-รอบ: 2026-12-31 11:49 · ฝ่ายชนะการแข่งขัน: ฝ่ายออกแบบผลิตภัณฑ์ (100 คะแนน)
+รอบ: 2026-12-31 19:06 · ฝ่ายชนะการแข่งขัน: ฝ่ายออกแบบผลิตภัณฑ์ (100 คะแนน)
 
 ## หลักฐานที่มีจริงตอนนี้
 - สินค้าใน manifest: 31 รายการ / มีลิงก์ไฟล์จริง: 31 / มีราคา: 31
@@ -19,14 +19,12 @@
 - token autopost สำหรับโพสต์อัตโนมัติจริง
 
 ## สิ่งที่สภาตัดสินรอบนี้
-**สรุปผลการตรวจสอบและคำสั่งปฏิบัติการ**
+**สรุปปัญหาและแผนพัฒนาตามแผนก**
 
-**1. คำตัดสินและสิ่งที่ต้องพัฒนา (Differentiated Capability)**
-
-| ฝ่าย | ปัญหาหลัก | สิ่งที่ควรพัฒนา | วิธีวัดผล (KPI) |
-|------|------------|------------------|-----------------|
-| **ผลิตหนังสือ** | ไฟล์ไม่ครบ, ราคาไม่ครบ, เนื้อหาสั้น (<300 คำ), ซ้ำซ้อน | **Content Integrity:** ตรวจสอบไฟล์ให้ครบ 100%, กำหนดราคาชัดเจน, ขยายเนื้อหาให้ ≥3,000 คำ, ลบรายการซ้ำ | 1. 100% ไฟล์ครบ<br>2. 100% มี Price<br>3. 90% เล่ม ≥3,000 คำ<br>4. 0% รายการซ้ำ |
-| **ออกแบบผลิตภัณฑ์** | CSS ขัดแย้ง (Dark body/White nav), Font ไม่ประกาศ | **UI Compliance & Micro-motion:** ปรับสีให้สอดคล้องกับ Theme, ประกาศ Font ใน CSS, เพิ่ม Animation "Wiggle" เฉพาะด้านซ้าย (ห้ามใช้ Popup) | 1. 100% สีสอดคล้อง<br>2. 100% Font declared<br>3. 100% Element มี Animation ถูกต้อง |
-| **การตลาดและราคา** | ราคาไม่ตรงฐาน (31 รายการ), ข้อมูลซ้ำซ้อน | **Price Reconciliation:** สร้าง Single Source of Truth ระหว่าง `pricing.json` และ `PRODUCTS.md`, ทำ Data Reconciliation ทุกสัปดาห์ | 1. 100% ราคา Match<br>2. 0% Duplicate rows<br>3. 100% Reconciliation |
-| **ทดสอบและคุณภาพ** | Build/Coverage 0%, Uptime 0%, ไม่มี Regression Test | **Automated Gatekeeping:** บังคับ Test Coverage ≥95% ก่อน Merge, เพิ่ม Regression Test ทุก Module, ตรวจสอบ Uptime | 1. ≥95% Test Coverage<br>2. ≥95% Uptime<br>3. 100% Regression Test |
-| **ขายและรายได้** | สินค้าไม่มีไฟล์, Live Status 0%, ช่องโหว่ Payment Gate | **Con
+| แผนก | ปัญหาหลัก | ความสามารถที่ควรพัฒนา (Differentiated Capability) | ตัวชี้วัด (KPI) | วิธีวัดผล |
+|------|------------|----------------------------------------|---------------------|-----------|
+| **ผลิตหนังสือ** | จำนวนเล่มไม่ครบ (หาย 19-46 เล่ม), ราคาไม่ตรง, เล่มสั้นเกิน (<3,000 คำ), โครงสร้างซ้ำ | **Content Integrity:** ปรับเนื้อหาให้ครบถ้วนและมีความยาวเพียงพอ | เล่มที่ผ่านเกณฑ์ 50/50 | ตรวจสอบไฟล์ `content.md` และนับจำนวนคำ (≥3,000 คำ) ผ่านสคริปต์ |
+| **ออกแบบผลิตภัณฑ์** | Nav-background ขัดแย้ง, Font ไม่ประกาศ (undeclared), Icon ไม่สม่ำเสมอ | **UI Consistency & Micro-motion:** ควบคุมความสอดคล้องของ UI และ Motion เฉพาะจุด | UI Audit ผ่าน 100%, Latency < 100ms | ตรวจสอบ CSS/JS, กำหนด `class="wiggle-left"` และใช้ Mono-color |
+| **การตลาดและราคา** | ราคาไม่ตรง (31 จุด), ข้อมูลซ้ำซ้อน, ขาด Single-Source-of-Truth | **Data Reconciliation:** เชื่อมโยงราคาให้เป็นแหล่งข้อมูลเดียว (Single Source) | ราคาตรงฐานข้อมูล 31/31 | CI-Check เปรียบเทียบ `pricing.json` กับ `PRODUCTS.md` ทุก Push |
+| **ทดสอบและคุณภาพ** | Test Coverage 0%, Gate ยังไม่ทำงาน, Endpoint ไม่มีการวัดผล | **Automated Gate:** ตรวจสอบ CI/CD Pipeline และระบบอัตโนมัติ | Test Coverage ≥ 95%, Build Quality 100% | เพิ่ม Unit/Integration tests, รัน Security scan และ Metrics endpoint |
+| **ฝ่ายขายและหน้าร้าน** | สินค้าไม่มีไฟล์, Live flag = 0, ขาด Conversion Path | **Live-Ready Inventory:** 
